@@ -1,120 +1,129 @@
 ### Hi there 👋
 
-I'm [Mansi Manhas](https://www.mansimanhas.in/) and I'm a senior software engineer with ~9 years of extensive experience in full-stack development, application performance optimization, and team mentoring.
+I'm [Mansi Manhas](https://mansimanhas.co.in/), a Senior Software Engineer at EPAM Systems (previously SAP Labs) with **~10 years** of experience building full-stack applications for **B2B enterprise products** and business-critical systems.
 
-Let's link up on [LinkedIn](https://www.linkedin.com/in/mansimanhas/)!
+I work across the stack (React, Node.js, TypeScript, microfrontends and microservices) and focus on **performance**, **scalability**, **reliability** and **code quality**. I've led shared component libraries used across **8 production apps**, handled production incidents end to end, and enjoy mentoring developers.
 
-## Tech Stack 
+🎤 Speaking at **React Advanced London 2026** and **React Summit US 2026**: [_The Hidden Cost of Shared Frontend Code_](https://gitnation.com/contents/the-hidden-cost-of-shared-frontend-code-lessons-from-8-apps-and-one-monorepo)
+
+Let's link up on [LinkedIn](https://www.linkedin.com/in/mansimanhas/) or read my writing on [Medium](https://mansimanhas.medium.com)!
+
+## Tech Stack
 
 ![React](https://img.shields.io/badge/-React-000?&logo=React)
-![React](https://img.shields.io/badge/-ReactQuery-000?&logo=ReactQuery)
-![Redux](https://img.shields.io/badge/-Redux-000?&logo=Redux)
 ![Next.js](https://img.shields.io/badge/-Next.js-000?&logo=Next.js)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-000?&logo=TypeScript)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-000?&logo=JavaScript)
-![HTML](https://img.shields.io/badge/-HTML-000?&logo=HTML)
-![CSS](https://img.shields.io/badge/-CSS-000?&logo=CSS)
-![Styled-Components](https://img.shields.io/badge/-StyledComponents-000?&logo=StyledComponents)
+![ReactQuery](https://img.shields.io/badge/-TanStackQuery-000?&logo=ReactQuery)
+![Redux](https://img.shields.io/badge/-Redux-000?&logo=Redux)
+![Microfrontends](https://img.shields.io/badge/-Microfrontends-000?&logo=webpack)
 ![TailwindCSS](https://img.shields.io/badge/-TailwindCSS-000?&logo=tailwindcss)
-![Node](https://img.shields.io/badge/-NodeJs-000?&logo=NodeJs)
-![Expres](https://img.shields.io/badge/-Express-000?&logo=Express)
-![Postgress](https://img.shields.io/badge/-PostgreSQL-000?&logo=PostgreSQL)
-![MYSQL](https://img.shields.io/badge/-MYSQL-000?&logo=MYSQL)
-![MYSQL](https://img.shields.io/badge/-MongoDB-000?&logo=MongoDB)
-![Prisma](https://img.shields.io/badge/-Prisma-000?&logo=prisma)
-![Prisma](https://img.shields.io/badge/-REST-000?&logo=REST)
-![Prisma](https://img.shields.io/badge/-GraphQL-000?&logo=GraphQL)
-![MSAzure](https://img.shields.io/badge/-MSAzure-000?&logo=Azure)
-![AWS](https://img.shields.io/badge/-AWS-000?&logo=aws)
+![Styled-Components](https://img.shields.io/badge/-StyledComponents-000?&logo=StyledComponents)
+![MaterialUI](https://img.shields.io/badge/-MaterialUI-000?&logo=MUI)
+![Node](https://img.shields.io/badge/-NodeJs-000?&logo=Node.js)
+![Express](https://img.shields.io/badge/-Express-000?&logo=Express)
+![Microservices](https://img.shields.io/badge/-Microservices-000?&logo=serverless)
+![GraphQL](https://img.shields.io/badge/-GraphQL-000?&logo=GraphQL)
+![REST](https://img.shields.io/badge/-REST-000?&logo=OpenAPIInitiative)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-000?&logo=PostgreSQL)
+![MongoDB](https://img.shields.io/badge/-MongoDB-000?&logo=MongoDB)
+![PubSub](https://img.shields.io/badge/-Pub/Sub-000?&logo=GoogleCloud)
 ![Docker](https://img.shields.io/badge/-Docker-000?&logo=Docker)
-![Docker](https://img.shields.io/badge/-Kubernetes-000?&logo=Kubernetes)
+![CI/CD](https://img.shields.io/badge/-GitHubActions-000?&logo=GitHubActions)
+![GCP](https://img.shields.io/badge/-GCP-000?&logo=GoogleCloud)
+![AWS](https://img.shields.io/badge/-AWS-000?&logo=amazonwebservices)
+![Azure](https://img.shields.io/badge/-Azure-000?&logo=microsoftazure)
 
-Testing Libs & Other Tools
+Testing
 
 ![Jest](https://img.shields.io/badge/-Jest-000?&logo=Jest)
-![Karma](https://img.shields.io/badge/-Karma-000?&logo=Karma)
-![Qunits](https://img.shields.io/badge/-Qunits-000?&logo=Qunit)
-![Qunits](https://img.shields.io/badge/-Cypress-000?&logo=Cypress)
-![Qunits](https://img.shields.io/badge/-Mocha-000?&logo=Mocha)
-![Qunits](https://img.shields.io/badge/-Git-000?&logo=Git)
-![Qunits](https://img.shields.io/badge/-Github-000?&logo=Github)
-![SonarQube](https://img.shields.io/badge/-SonarQube-000?&logo=SonarQube)
-![Kibana](https://img.shields.io/badge/-Kibana-000?&logo=Kibana)
-![Qunits](https://img.shields.io/badge/-Jira-000?&logo=Jira)
-![Qunits](https://img.shields.io/badge/-Trello-000?&logo=Trello)
+![ReactTestingLibrary](https://img.shields.io/badge/-ReactTestingLibrary-000?&logo=TestingLibrary)
+![Playwright](https://img.shields.io/badge/-Playwright-000?&logo=Playwright)
 
 ![giphy](https://user-images.githubusercontent.com/18692751/219429648-5ca7da55-ed8b-47b1-82fb-80714eafb819.gif)
 
+## Experience
+
+- **EPAM Systems** · Senior Software Engineer · _Feb 2022 – present_ · Remote
+  - Led a shared-UI monorepo behind **8 production supply-chain apps**: auth, navigation and user profile moved into 4 shared packages, so a fix ships once instead of eight times.
+  - Built a full-stack campaign platform for global fast-food brands (React, Redux Saga, Node.js, TypeScript, PostgreSQL).
+  - Introduced TanStack Query across microfrontend dashboards of a tax-compliance SaaS: one shared cache, request deduplication and polling for long-running jobs.
+  - Rebuilt a legacy healthcare access-management app in React: virtualization, cursor pagination and code splitting for **~20% faster UI load**.
+- **SAP Labs** · Software Developer · _Aug 2017 – Feb 2022_ · Bangalore
+  - Full-stack features for SAP Central Business Configuration; cut a critical workflow from **9s to 3s**.
+  - Fiori apps for S/4HANA Production Planning, including the Capacity Planner and Production Planning Board (Gantt scheduling).
+  - Performance SPOC and UX Advocate; owned the code-quality process for a 40+ engineer team. **SAP Hackathon winner** (demoed at SAP Walldorf, Germany).
+
+## Talks
+
+### [The Hidden Cost of Shared Frontend Code: Lessons From 8 Apps and One Monorepo](https://gitnation.com/contents/the-hidden-cost-of-shared-frontend-code-lessons-from-8-apps-and-one-monorepo)
+
+Duplicate React instances, over-flexible shared components and cross-team refactors, and the dependency contracts, API design and staged migrations that worked.
+
+- [React Advanced London 2026](https://gitnation.com/contents/the-hidden-cost-of-shared-frontend-code-lessons-from-8-apps-and-one-monorepo) (Oct 2026, remote)
+- [React Summit US 2026](https://gitnation.com/contents/the-hidden-cost-of-shared-frontend-code-lessons-from-8-apps-and-one-monorepo-3776) (Nov 2026, remote)
+- [Slides](https://docs.google.com/presentation/d/1wzEPNAfur06waaPLtm7kWIHserbxDtQ1_aMqNiEhPnQ/edit?usp=sharing)
+
 ## Side projects
 
-### [DataViz Dashboard](https://github.com/mansi-manhas/dashboard)
-DataViz Dashboard is a web application that helps users visualize and analyze their data interactively and intuitively. It is built with ReactJs, TypeScript, and Styled Components, using modern web development technologies and best practices.
-Users can choose from different types of charts to display their data, view key metrics at a glance, and customize their dashboard as per their requirements.
-![image](https://user-images.githubusercontent.com/18692751/235984722-f0a6d53c-fd04-48a9-84bb-184f80c60778.png)
+### AI Commerce Visibility Tracker _(in progress)_
 
-### [Agile Central Dashboard & Automating Sub Task Creation in Jira](https://github.com/mansi-manhas/jira-board-daily-scrum)
-This web application provides a comprehensive and convenient view of all Jira tasks across multiple teams for managers. It is built using ReactJs and NodeJs. The application consists of a dark-themed user interface with a navigation bar and various widgets displaying different types of data. The application allows managers to see the overall score, daily bug statistics, sonar issues, and active sprint information for each team.
-![image](https://user-images.githubusercontent.com/18692751/219423213-b048ce86-d0d7-4890-97e5-c35469c2f92b.png)
+Shows store owners how visible their site is in AI answers. It runs relevant queries through ChatGPT, Gemini and Perplexity and reports a visibility score (the percentage of answers that mention the store), tracked over time.
+Built with TimescaleDB, pgvector and pg-boss.
+<img width="923" height="641" alt="image" src="https://github.com/user-attachments/assets/cd96960e-a398-489f-bc63-3a37b889d337" />
 
-### [SQL Editor View with Performance Optimizations and implementation of Virtualization](https://github.com/mansi-manhas/sql-query-editor-view)
-The SQL Editor View is a web application that allows users to write, run, and view the results of SQL queries on a mock database. The application is optimized for fast loading and rendering of large data sets.
-![image](https://user-images.githubusercontent.com/18692751/236386041-0f763645-49e7-4abe-920d-a350554845a0.png)
 
-### [Free AI Blog Title and Meta Description Generator](https://github.com/mansi-manhas/free-ai-blog-title-and-meta-description-generator/)
-This tool generates engaging, SEO-friendly blog titles and meta descriptions using target keywords or your blog content.
-Built using Next.js and deployed using vercel
+### Low Stock Alert
+
+Real-time inventory monitoring app that tracks stock updates via webhooks and Google Cloud Pub/Sub, with event-driven alerts for low inventory and a dashboard for real-time visibility.
+Built with Node.js, React.js, MongoDB, GCP PostgreSQL, Webhooks and Pub/Sub.
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/7d6dbac8-f324-4939-b18b-402d3327d525" />
+
+
+### [Shared UI Monorepo](https://github.com/mansi-manhas/shared-ui-monorepo)
+
+Monorepo for shared UI packages, set up as pnpm workspaces with versioned releases via Changesets and aligned dependency versions.
+Built with TypeScript, pnpm workspaces, Changesets, syncpack and GitHub Actions.
+<img width="1290" height="710" alt="image" src="https://github.com/user-attachments/assets/6a4597b5-d662-4040-80b8-e773752519a6" />
+
+
+### [AI Blog Title & Meta Description Generator](https://github.com/mansi-manhas/free-ai-blog-title-and-meta-description-generator/)
+
+Small tool that generates blog titles and meta descriptions, built to explore OpenAI API integration and fine-tuned models.
 ![image](https://github.com/mansi-manhas/free-ai-blog-title-and-meta-description-generator/assets/18692751/c078f1bd-8df7-4859-8fe8-e03f73ec2390)
 
-### [Free AI Cover Letter Generator](https://github.com/mansi-manhas/free-ai-cover-letter-generator)
-This tool generates genuine cover letters using user's resume and the job description. 
-Built using React.js and Node.js
-![image](https://github.com/mansi-manhas/free-ai-cover-letter-generator/assets/18692751/d55c1cb0-895d-4b0a-b0a1-ff8391c4ceca)
+### [Agile Central Dashboard & Automating Sub Task Creation in Jira](https://github.com/mansi-manhas/jira-board-daily-scrum)
 
-### [My Portfolio Page](https://www.mansimanhas.in/)
-![image](https://github.com/mansi-manhas/mansi-manhas/assets/18692751/a67f2d7f-4a5d-4224-a81d-9f84c2ef2350)
-
-### [Simple portfolio webpage for developers](https://github.com/mansi-manhas/portfolio-webpage)
-![image](https://github.com/mansi-manhas/portfolio-webpage/assets/18692751/ccc90f04-704a-4367-8a40-52fb91534a27)
-
-### [Results Summary Component using HTML + CSS Grid and flexbox](https://github.com/mansi-manhas/result-summary-component-using-css-grid-and-flexbox)
-This component built using HTML and CSS, is a user interface that displays the results of a test taken by the user. It is responsive to all device sizes. 
-![image](https://user-images.githubusercontent.com/18692751/235986292-d19c0f00-558b-4b97-95d0-b9eda811c5b6.png)
+A central board that brings all relevant Jira bugs, tickets and stories into one place, for managers overseeing several teams.
+Built with Node.js, Express and the Jira API.
+![image](https://user-images.githubusercontent.com/18692751/219423213-b048ce86-d0d7-4890-97e5-c35469c2f92b.png)
 
 ### [View all Projects](https://github.com/mansi-manhas?tab=repositories)
 
 ## Blogs
 
-1. [A Quick Look at React 19’s New Hooks](https://blog.stackademic.com/a-quick-look-at-react-19s-new-hooks-b3f5b7026577)
-2. [Understand target in Docker Compose](https://www.warp.dev/terminus/docker-compose-target)
-3. [React.js Performance Optimization Techniques](https://levelup.gitconnected.com/react-js-performance-optimization-techniques-39728d89e56e)
-4. [Perform Rollout Restarts In Kubernetes](https://www.warp.dev/terminus/kubectl-rollout-restart)
-5. [Mastering Low-Level Design](https://levelup.gitconnected.com/mastering-low-level-design-technical-interviews-tips-and-resources-1df00522d334)
-6. [Using .env file in Docker Compose](https://www.warp.dev/terminus/docker-compose-env-file)
-7. [Top AI Tools Revolutionizing Travel Planning and Itineraries for a Seamless Travel Experience](https://medium.com/geekculture/top-ai-tools-revolutionizing-travel-planning-and-itineraries-for-a-seamless-travel-experience-6c5635f1039)
+1. [The Two Decisions That Make or Break Your Component Library](https://wearecommunity.io/communities/india-united-ui-community/articles/8749) · WeAreCommunity
+2. [Designing an Enterprise User Directory (ICF-Style Problem)](https://levelup.gitconnected.com/designing-an-enterprise-user-directory-icf-style-problem-fbbc0d2c4392) · Level Up Coding
+3. [Building Accessible Web Interfaces and Apps](https://levelup.gitconnected.com/building-accessible-web-interfaces-and-apps-9e728c240e5f) · Level Up Coding
+4. [How Node.js Event Loop Works Internally (Call Stack, Microtasks, Macrotasks, and libuv Explained)](https://levelup.gitconnected.com/how-node-js-event-loop-works-internally-call-stack-microtasks-macrotasks-and-libuv-explained-9076d3119b4d) · Level Up Coding
+5. [Understanding Storage in System Architecture](https://aws.plainenglish.io/understanding-storage-in-system-architecture-89f378710cc9) · AWS in Plain English
+6. [ReactJs Performance Optimization Techniques](https://wearecommunity.io/communities/india-united-ui-community/articles/1879) · WeAreCommunity
+7. [Improve Your Core Web Vitals](https://levelup.gitconnected.com/improve-your-core-web-vitals-essential-metrics-to-improve-website-performance-and-user-experience-e82e7a47ff8b) · Level Up Coding
+8. [A Quick Look at React 19’s New Hooks](https://blog.stackademic.com/a-quick-look-at-react-19s-new-hooks-b3f5b7026577) · Stackademic
+9. [How To Get Kubernetes Secrets With kubectl](https://www.warp.dev/terminus/kubectl-get-secrets) · Warp Terminus
+10. [Use An .env File in Docker Compose](https://www.warp.dev/terminus/docker-compose-env-file) · Warp Terminus
 
-### [View all blogs](https://www.linkedin.com/in/mansimanhas/)
+### [View all blogs](https://mansimanhas.in/articles)
 
 ## Certifications
 
-- Microsoft Azure Certified: Data Fundamentals
-- Digital Skills - User Experience hosted by Accenture on FutureLearn
+- [Claude Code in Action](https://verify.skilljar.com/c/jtgakgogm9yu) · Anthropic (2026)
+- [Introduction to Agent Skills](https://verify.skilljar.com/c/m2ckugtad4mw) · Anthropic (2026)
+- [Microsoft Azure Data Fundamentals](https://www.credly.com/badges/c132fbb5-0af6-4c2d-9201-99c77277cb07/public_url) · Microsoft
+- [User Experience – Digital Skills](https://www.futurelearn.com/certificates/hu8ikph) · Accenture on FutureLearn
+- AWS Essential Training for Developers · LinkedIn Learning
 
-## GitHub Stats:
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=mansi-manhas&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+## Education
 
-
-
-<!--
-**mansi-manhas/mansi-manhas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **M.Tech, Computer Software Engineering** · BITS Pilani (2017 – 2021)
+- **BCA, Computer Science** · Christ University, Bangalore (2014 – 2017)
