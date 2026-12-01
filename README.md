@@ -66,7 +66,7 @@ Duplicate React instances, over-flexible shared components and cross-team refact
 
 ## Side projects
 
-### AI Commerce Visibility Tracker _(in progress)_
+### AI Commerce Visibility Tracker _(currently building)_
 
 Shows store owners how visible their site is in AI answers. It runs relevant queries through ChatGPT, Gemini and Perplexity and reports a visibility score (the percentage of answers that mention the store), tracked over time.
 Built with TimescaleDB, pgvector and pg-boss.
