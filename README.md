@@ -131,19 +131,19 @@ Duplicate React instances, over-flexible shared components and cross-team refact
 
 Shows store owners how visible their site is in AI answers. It runs relevant queries through ChatGPT, Gemini and Perplexity and reports a visibility score (the percentage of answers that mention the store), tracked over time.
 Built with TimescaleDB, pgvector and pg-boss.
-![image](https://mansimanhas.in/images/project-images/ai-commerce-app.png)
+<img width="923" height="641" alt="image" src="https://github.com/user-attachments/assets/cd96960e-a398-489f-bc63-3a37b889d337" />
 
 ### Low Stock Alert
 
 Real-time inventory monitoring app that tracks stock updates via webhooks and Google Cloud Pub/Sub, with event-driven alerts for low inventory and a dashboard for real-time visibility.
 Built with Node.js, React.js, MongoDB, GCP PostgreSQL, Webhooks and Pub/Sub.
-![image](https://mansimanhas.in/images/project-images/low-stock-alert-v1.png)
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/7d6dbac8-f324-4939-b18b-402d3327d525" />
 
 ### [Shared UI Monorepo](https://github.com/mansi-manhas/shared-ui-monorepo)
 
 Monorepo for shared UI packages, set up as pnpm workspaces with versioned releases via Changesets and aligned dependency versions.
 Built with TypeScript, pnpm workspaces, Changesets, syncpack and GitHub Actions.
-![image](https://mansimanhas.in/images/project-images/shared-ui-monorepo-v1.png)
+<img width="1290" height="710" alt="image" src="https://github.com/user-attachments/assets/6a4597b5-d662-4040-80b8-e773752519a6" />
 
 ### [AI Blog Title & Meta Description Generator](https://github.com/mansi-manhas/free-ai-blog-title-and-meta-description-generator/)
 
